@@ -1,4 +1,4 @@
-# bug
+# dyndns
 
 [![Build Status](https://travis-ci.com/magetron/ailink.svg?token=1egyyzxUBmAzQpnmo8g4&branch=master)](https://travis-ci.com/magetron/ailink)
 ![C++](https://img.shields.io/badge/C%2B%2B-1z-red)
